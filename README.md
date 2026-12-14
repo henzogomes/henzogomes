@@ -1,155 +1,52 @@
 # Henzo Gomes
 
-- **Location:** São Paulo, Brazil
-- **Email:** henzo.gomes@gmail.com
-- **LinkedIn:** [linkedin.com/in/henzo](https://linkedin.com/in/henzo/)
+Fullstack software engineer at [CI&T](https://ciandt.com), based in São Paulo, Brazil. I've been
+writing code since 2014, and these days I split my time between an AI platform for
+enterprise contracts and the agentic tooling my team uses to ship it.
 
----
+[LinkedIn](https://linkedin.com/in/henzo/) · henzo.gomes@gmail.com
 
-## About Me
+## Now
 
-👋 Hi there! I'm a passionate Senior Software Engineer from São Paulo, Brazil, with 8+ years of experience crafting scalable web applications and distributed systems. I love building user-centric solutions using modern technologies like React, TypeScript, and Node.js. When I'm not coding, you'll find me mentoring developers, optimizing performance, or exploring the latest tech trends. Always excited to collaborate on innovative projects that make a real impact! 🚀
+**AI contract intelligence for a global food-services company** · CI&T · early 2026 – present
 
-## 🔭 Currently Working On
-- Frontend components for major e-commerce platform redesign using React, Next.js, and XState
-- Building scalable user interfaces and comprehensive testing strategies
-- Mentoring junior developers and fostering collaborative development environments
+Contract analysts used to review contracts as PDFs, by hand. The platform reads them, makes
+them searchable by meaning, and answers questions grounded in the contract text.
 
-## 🌱 What I'm Learning
-- Advanced state management patterns with XState
-- Performance optimization techniques for large-scale applications
-- Latest trends in frontend architecture and testing methodologies
+- Fullstack: React 19 + TypeScript front end, .NET 8 API, Python data pipeline and migrations
+- AI pipeline: Azure Document Intelligence for parsing, Azure OpenAI embeddings stored in
+  PostgreSQL + pgvector for semantic search, and a Copilot that answers only from contract content
+- Delivery: tests with Vitest, Playwright and Testcontainers; releases across the front end, API and data repos
 
-## 💬 Let's Connect!
-- 💼 Open to interesting collaboration opportunities
-- 🤝 Happy to discuss React, TypeScript, Node.js, or any web development topics
-- 📫 Reach out via [LinkedIn](https://linkedin.com/in/henzo/) or email
+**Agentic software delivery.** I help build the team's Claude Code plugin that takes a work item
+from spec to pull request, and I run my own work with parallel sessions and sub-agents.
 
----
+## Open source
+
+- **[claude-slot](https://github.com/henzogomes/claude-slot):** a machine-wide job queue for
+  Claude Code. Parallel sessions and agents share one machine without running every test suite
+  at once. Python, standard library only, macOS and Linux.
+
+## Stack
+
+- **Front end:** HTML, CSS, TypeScript, React, Next.js, XState, Vue.js
+- **Back end:** .NET / C#, Node.js, Python, PHP / Laravel
+- **Data:** PostgreSQL + pgvector, MySQL, Oracle
+- **Cloud & tools:** Azure, AWS, Docker, GitHub Actions, Azure DevOps
+- **AI:** Claude Code, LLM agents, embeddings and semantic search
 
 ## Experience
 
-### CI&T, São Paulo, Brazil (Remote) — Senior Software Engineer
-**E-commerce Platform**
-*January 2025 - Present*
-
-- Engineered frontend components for the redesign of a major ecommerce website
-- Built modern, scalable user interfaces using React, Next.js, and XState
-- Developed unit and integration tests using Jest and Playwright
-- Collaborated closely with cross-functional teams (design, backend, QA) to deliver a seamless online shopping experience
-
-**Technologies:** React, Next.js, XState, Jest, Playwright
-
-### CI&T, São Paulo, Brazil (Remote) — Senior Software Engineer
-**Consumer Health Brands**
-*June 2023 - December 2024*
-
-- Developed dynamic web applications and websites using TypeScript, Next.js, and React, with expertise in Node.js API development
-- Collaborated with business stakeholders to create and launch new websites for various client brands
-- Mentored junior and core developers, fostering a collaborative and knowledge-sharing environment
-- Guided the client through a seamless migration from Drupal to TypeScript/React
-- Reduced page load times by 40% and increased user engagement metrics across 12 brand websites with combined traffic of 3M+ monthly visitors
-- Implemented static page generation with Next.js, decreasing hosting costs by 70% while improving site reliability
-
-**Technologies:** TypeScript, Node.js, React, Next.js, PostgreSQL, Docker, AWS
-
-### CI&T, São Paulo, Brazil (Remote) — Full Stack Software Engineer
-**Healthcare Consumer Products**
-*August 2021 - June 2023*
-
-- Delivered robust and scalable PHP applications using the Laravel framework
-- Mentored junior developers, contributing to team skill development
-- Developed Drupal websites and gathered requirements with product area to design solutions for business needs
-- Developed and integrated new features for the client's ecommerce platform
-- Designed solutions, facilitated task prioritization, and planned project deliveries ensuring timely execution
-- Collaborated closely with the client's team, participating in meetings conducted in English and delivering presentations and training
-- Developed RESTful APIs with Node and Express
-- Developed a chatbot that could be trained with custom data
-
-**Technologies:** PHP, Drupal, Laravel, MySQL, JavaScript, Node.js, Express.js
-
-### NewM, São Paulo, Brazil — Full Stack Software Engineer
-**PHP | Client: Consórcio Embracon**
-*January 2019 - July 2021*
-
-- Led the development of the CRM app with a team of 4 developers and a QA engineer
-- Improved sales flow, user experience, and retention within the CRM application
-- Optimized the backend API and tuned SQL queries, reducing cloud resource usage by 20%
-- Implemented custom events (GTM) for the web and Android versions of the CRM app
-- Led development of a CRM application serving 2000+ sales representatives, supporting a 35% growth in user base
-
-**Technologies:** PHP, Java, Kotlin, PostgreSQL, Laravel, Vue.js, JavaScript, Docker
-
-### Austa, São Paulo, Brazil — Full Stack Software Engineer
-**PHP**
-*October 2014 - December 2018*
-
-- Frontend and backend development of web applications using PHP, Laravel, and Oracle database
-- Used PHP 5.6, with front-end interfaces in HTML5, CSS3, and jQuery, using the Bootstrap 3 framework
-- Developed the CRM app, led training for the sales team, and designed the Lead distribution system
-- Integrated facial recognition technology to minimize fraudulent activities during clinic consultations, reducing overall cost
-- Designed a reports service capable of handling millions of rows, accessible via API and a frontend dashboard with data visualization
-
-**Technologies:** PHP, Laravel, Oracle, MySQL, JavaScript, Bootstrap
-
----
-
-## Technical Skills
-
-### Frontend
-- **Languages:** TypeScript, JavaScript
-- **Frameworks/Libraries:** React, Vue.js, Next.js, XState
-- **UI/Styling:** HTML5, CSS3, Bootstrap, jQuery
-
-### Backend
-- **Languages:** Node.js, PHP
-- **Frameworks:** Laravel, Express.js
-- **APIs:** RESTful APIs, Node.js API development
-
-### Databases
-- PostgreSQL, Oracle, MySQL, SQLite
-
-### DevOps & Tools
-- **Cloud:** AWS, Docker
-- **Version Control:** Git, GitLab, GitHub, BitBucket
-- **CI/CD:** Jenkins, automated pipelines
-- **Operating Systems:** Linux
-- **Quality Assurance:** Jest, Playwright, automated testing, telemetry, bug tracking
-
-### Process & Methodologies
-- CI/CD pipelines
-- Automated testing
-- Agile development
-- Code review and mentoring
-- Cross-functional collaboration
-
----
+- **CI&T** (2021 – present)
+  - AI contract intelligence platform, fullstack · early 2026 – present
+  - E-commerce platform redesign, front end (React, Next.js, XState) · Jan 2025 – early 2026
+  - Consumer health brands: led a Drupal → Next.js migration across 12 brand sites (3M+ monthly
+    visitors): 40% faster page loads, 70% lower hosting costs · 2023 – 2024
+  - Healthcare consumer products: Laravel and Node.js APIs, Drupal sites, e-commerce features · 2021 – 2023
+- **NewM** (2019 – 2021): led a CRM used by 2,000+ sales reps; cut cloud usage 20% through a 35% user-base growth
+- **Austa** (2014 – 2018): CRM, lead distribution, a reports service over millions of rows, and
+  facial recognition against consultation fraud
 
 ## Languages
 
-- **Portuguese:** Native
-- **English:** C1 ([certified by Voxy](https://app.voxy.com/certificates/proficiency-test/651da81fe047be8d80c3e663/))
-- **Spanish:** Intermediate
-
----
-
-## Key Achievements
-
-### At CI&T
-- Developed web applications, websites and APIs for **major e-commerce, healthcare, and consumer product companies**
-- Successfully delivered robust and scalable web applications and APIs using the Laravel framework and Express.js
-
-### Consumer Health Brands Project Highlights
-- Guided the client through a seamless migration from Drupal to TypeScript/React
-- Reduced page load times by 40% and increased user engagement metrics across 12 brand websites
-- Combined traffic of 3M+ monthly visitors across managed websites
-- Implemented static page generation with Next.js, decreasing hosting costs by 70% while improving site reliability
-
-### NewM Project Highlights
-- Led development of a CRM application serving 2000+ sales representatives
-- Implemented optimizations that reduced cloud resource usage by 20% while supporting a 35% growth in user base
-
-### Austa Project Highlights
-- Designed a reports service capable of handling millions of rows
-- Created accessible API and frontend dashboard with data visualization
-- Implemented facial recognition technology to reduce fraudulent activities and costs
+Portuguese (native) · English (C1, [certified](https://app.voxy.com/certificates/proficiency-test/651da81fe047be8d80c3e663/)) · Spanish (intermediate)
