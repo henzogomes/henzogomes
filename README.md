@@ -1,6 +1,6 @@
 # Henzo Gomes
 
-Fullstack software engineer at [CI&T](https://ciandt.com), based in São Paulo, Brazil. I've been
+Fullstack software engineer at [CI&T](https://ciandt.com), based in Brazil. I've been
 writing code since 2014, and these days I split my time between an AI platform for
 enterprise contracts and the agentic tooling my team uses to ship it.
 
@@ -39,7 +39,7 @@ from spec to pull request, and I run my own work with parallel sessions and sub-
 
 - **CI&T** (2021 – present)
   - AI contract intelligence platform, fullstack · early 2026 – present
-  - E-commerce platform redesign, front end (React, Next.js, XState) · Jan 2025 – early 2026
+  - E-commerce platform redesign, front end (React, Next.js, XState) · Aug 2024 – early 2026
   - Consumer health brands: led a Drupal → Next.js migration across 12 brand sites (3M+ monthly
     visitors): 40% faster page loads, 70% lower hosting costs · 2023 – 2024
   - Healthcare consumer products: Laravel and Node.js APIs, Drupal sites, e-commerce features · 2021 – 2023
